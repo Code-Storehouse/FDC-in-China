@@ -11,7 +11,10 @@ This repository contains R scripts to reproduce the four figures from the paper.
 
 ## Required packages
 
-Please install these packages first:
+### R version
+- R ≥ 4.6.0 (tested with recent versions)
+
+### Required R packages
 ```r
 install.packages(c("tidyverse", "ggh4x", "ggtext", "ggpattern", "patchwork", "legendry"))
 ```
